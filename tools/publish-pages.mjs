@@ -14,6 +14,7 @@ const version = createHash("sha256").update(bundle).digest("hex").slice(0, 10);
 await mkdir(outputDir, { recursive: true });
 await copyFile(bundlePath, resolve(outputDir, "portfolio-react.js"));
 await copyFile(cssPath, resolve(outputDir, "portfolio-react.css"));
+await copyFile(resolve(root, "src/site-i18n.js"), resolve(root, "site-i18n.js"));
 
 const sourcePath = resolve(root, "src/index.html");
 const sourceHtml = await readFile(sourcePath, "utf8");

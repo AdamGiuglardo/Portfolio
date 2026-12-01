@@ -3,7 +3,7 @@
   "width": 1280,
   "height": 720,
   "fps": 30,
-  "duration": 122.471,
+  "duration": 122.638,
   "scenes": [
     {
       "start": 0,
@@ -12,175 +12,175 @@
       "text": "Découvrons le portfolio d’Adam Giuglardo, étape par étape."
     },
     {
-      "start": 3.341,
+      "start": 3.34,
       "chapter": "À PROPOS DE MOI",
       "title": "Comprendre. Connecter. Sécuriser.",
       "text": "Un parcours en Réseaux & Télécommunications, construit projet après projet."
     },
     {
-      "start": 5.744,
+      "start": 5.742,
       "chapter": "PROJETS",
       "title": "Projet intégratif SAE 2.04",
       "text": "Une infrastructure d’entreprise : routage, services et administration réseau."
     },
     {
-      "start": 11.61,
+      "start": 11.593,
       "chapter": "PROJETS",
       "title": "Infrastructure réseau",
       "text": "Du Wi-Fi, de l’adressage et des services sur de vrais équipements."
     },
     {
-      "start": 17.427,
+      "start": 17.543,
       "chapter": "PROJETS",
       "title": "Portfolio",
       "text": "Le site que tu explores : mon parcours, mes compétences et mes réalisations."
     },
     {
-      "start": 23.143,
+      "start": 23.359,
       "chapter": "PROJETS",
       "title": "Analyse de signaux",
       "text": "Observer les signaux, mesurer leurs propriétés et interpréter les résultats."
     },
     {
-      "start": 28.843,
+      "start": 29.043,
       "chapter": "PROJETS",
       "title": "Téléphonie sur IP",
       "text": "Faire communiquer des postes SIP, DECT et analogiques grâce à un IPBX."
     },
     {
-      "start": 34.481,
+      "start": 34.649,
       "chapter": "COMPÉTENCES",
       "title": "Installation d’équipements",
       "text": "Switchs Cisco, routeurs et points d’accès : apprendre à connecter les équipements."
     },
     {
-      "start": 38.614,
+      "start": 38.81,
       "chapter": "COMPÉTENCES",
       "title": "Virtualisation",
       "text": "VMware et VirtualBox pour déployer des serveurs et simuler des architectures."
     },
     {
-      "start": 42.777,
+      "start": 42.959,
       "chapter": "COMPÉTENCES",
       "title": "Services réseau",
       "text": "DNS, DHCP, Active Directory et SSH : les services au cœur du réseau."
     },
     {
-      "start": 46.943,
+      "start": 47.126,
       "chapter": "COMPÉTENCES",
       "title": "Développement Web",
       "text": "Créer des interfaces web pour présenter des informations et des projets."
     },
     {
-      "start": 51.11,
+      "start": 51.292,
       "chapter": "COMPÉTENCES",
       "title": "Bash & Linux",
       "text": "Administrer Linux et automatiser les tâches avec des scripts Bash."
     },
     {
-      "start": 55.276,
+      "start": 55.459,
       "chapter": "COMPÉTENCES",
       "title": "Python",
       "text": "Développer des scripts et traiter des données avec Python."
     },
     {
-      "start": 59.443,
+      "start": 59.626,
       "chapter": "COMPÉTENCES",
       "title": "Bases de données",
       "text": "Organiser les données et travailler avec les bases de données."
     },
     {
-      "start": 63.609,
+      "start": 63.792,
       "chapter": "COMPÉTENCES",
       "title": "GBF",
       "text": "Générer des signaux pour les observer et les comparer."
     },
     {
-      "start": 67.775,
+      "start": 67.959,
       "chapter": "COMPÉTENCES",
       "title": "Oscilloscope",
       "text": "Mesurer l’amplitude, la période et le bruit à l’oscilloscope."
     },
     {
-      "start": 71.942,
+      "start": 72.125,
       "chapter": "COMPÉTENCES",
       "title": "Téléphonie sur IP (VoIP)",
       "text": "Configurer et tester des communications téléphoniques sur IP."
     },
     {
-      "start": 76.108,
+      "start": 76.291,
       "chapter": "FORMATION",
       "title": "Un parcours tourné vers le numérique",
       "text": "Le BUT Réseaux & Télécommunications, à l’IUT Clermont Auvergne."
     },
     {
-      "start": 80.24,
+      "start": 80.425,
       "chapter": "QUALITÉS PERSONNELLES",
       "title": "Assiduité",
       "text": "Des routines et des échéances pour avancer avec constance."
     },
     {
-      "start": 83.842,
+      "start": 84.025,
       "chapter": "QUALITÉS PERSONNELLES",
       "title": "Organisation",
       "text": "Planifier, découper les étapes et garder ses projets organisés."
     },
     {
-      "start": 87.458,
+      "start": 87.641,
       "chapter": "QUALITÉS PERSONNELLES",
       "title": "Patience",
       "text": "Tester, comprendre l’erreur et chercher une solution, étape par étape."
     },
     {
-      "start": 91.058,
+      "start": 91.26,
       "chapter": "QUALITÉS PERSONNELLES",
       "title": "Efficacité",
       "text": "Choisir des méthodes simples et automatiser ce qui peut l’être."
     },
     {
-      "start": 94.641,
+      "start": 94.858,
       "chapter": "QUALITÉS PERSONNELLES",
       "title": "Esprit d’équipe",
       "text": "Écouter, communiquer et avancer ensemble vers un objectif commun."
     },
     {
-      "start": 98.257,
+      "start": 98.474,
       "chapter": "QUALITÉS PERSONNELLES",
       "title": "Prévenance",
       "text": "Soigner les détails et anticiper les besoins des autres."
     },
     {
-      "start": 101.873,
+      "start": 102.058,
       "chapter": "LANGUES",
       "title": "Échanger dans plusieurs langues",
       "text": "Français, anglais, italien, arabe et espagnol : cinq langues présentées sur le site."
     },
     {
-      "start": 104.438,
+      "start": 104.621,
       "chapter": "DIVERS",
       "title": "Et en dehors des réseaux ?",
       "text": "Veille technologique, travail en équipe, jeux vidéo, musique et podcasts."
     },
     {
-      "start": 108.471,
+      "start": 108.655,
       "chapter": "C.V",
       "title": "Tout mon parcours, dans un document",
       "text": "Le CV est consultable et téléchargeable directement depuis le portfolio."
     },
     {
-      "start": 112.142,
+      "start": 112.323,
       "chapter": "CODE",
       "title": "Le portfolio a un autre niveau",
       "text": "Un code d’accès ouvre l’arcade du portfolio et ses cinq jeux."
     },
     {
-      "start": 115.568,
+      "start": 115.734,
       "chapter": "CONTACT",
       "title": "Construisons la suite",
       "text": "Une alternance, un projet ou un échange : les coordonnées sont à portée de clic."
     },
     {
-      "start": 118.837,
+      "start": 119.003,
       "chapter": "À TOI DE JOUER",
       "title": "La visite continue avec toi",
       "text": "Explore les projets, ouvre les compétences et prenons contact."
@@ -191,980 +191,980 @@
     "timingSource": "Recorded browser action timestamps",
     "rawEvents": [
       {
-        "time": 0.001,
+        "time": 0.003,
         "type": "boot",
         "pan": 0
       },
       {
-        "time": 2.704,
+        "time": 2.705,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 3.341,
+        "time": 3.34,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 5.744,
+        "time": 5.742,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 6.411,
+        "time": 6.41,
         "type": "move",
         "pan": 0.10354999999999998
       },
       {
-        "time": 7.008,
+        "time": 7.006,
         "type": "click",
         "pan": 0.15042499999999998
       },
       {
-        "time": 7.083,
+        "time": 7.062,
         "type": "pop",
         "pan": 0.15042499999999998
       },
       {
-        "time": 7.347,
+        "time": 7.325,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 11.312,
+        "time": 11.294,
         "type": "click",
         "pan": 0.273309375
       },
       {
-        "time": 12.276,
+        "time": 12.26,
         "type": "move",
         "pan": 0.10354999999999998
       },
       {
-        "time": 12.874,
+        "time": 12.84,
         "type": "click",
         "pan": 0.15042499999999998
       },
       {
-        "time": 12.914,
+        "time": 12.902,
         "type": "pop",
         "pan": 0.15042499999999998
       },
       {
-        "time": 13.175,
+        "time": 13.301,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 17.127,
+        "time": 17.244,
         "type": "click",
         "pan": 0.273309375
       },
       {
-        "time": 18.094,
+        "time": 18.209,
         "type": "move",
         "pan": 0.10354999999999998
       },
       {
-        "time": 18.691,
+        "time": 18.806,
         "type": "click",
         "pan": 0.15042499999999998
       },
       {
-        "time": 18.731,
+        "time": 18.848,
         "type": "pop",
         "pan": 0.15042499999999998
       },
       {
-        "time": 18.993,
+        "time": 19.11,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 22.844,
+        "time": 23.061,
         "type": "click",
         "pan": 0.273309375
       },
       {
-        "time": 23.809,
+        "time": 24.025,
         "type": "move",
         "pan": 0.10354999999999998
       },
       {
-        "time": 24.407,
+        "time": 24.606,
         "type": "click",
         "pan": 0.15042499999999998
       },
       {
-        "time": 24.446,
+        "time": 24.645,
         "type": "pop",
         "pan": 0.15042499999999998
       },
       {
-        "time": 24.708,
+        "time": 24.907,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 28.544,
+        "time": 28.743,
         "type": "click",
         "pan": 0.273309375
       },
       {
-        "time": 29.509,
+        "time": 29.708,
         "type": "move",
         "pan": 0.10354999999999998
       },
       {
-        "time": 30.107,
+        "time": 30.305,
         "type": "click",
         "pan": 0.15042499999999998
       },
       {
-        "time": 30.146,
+        "time": 30.345,
         "type": "pop",
         "pan": 0.15042499999999998
       },
       {
-        "time": 30.408,
+        "time": 30.609,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 34.174,
+        "time": 34.348,
         "type": "click",
         "pan": 0.273309375
       },
       {
-        "time": 34.481,
+        "time": 34.649,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 35.142,
+        "time": 35.308,
         "type": "move",
         "pan": -0.23815468750000002
       },
       {
-        "time": 35.723,
+        "time": 35.905,
         "type": "click",
         "pan": -0.19127968750000002
       },
       {
-        "time": 35.76,
+        "time": 35.945,
         "type": "pop",
         "pan": -0.19127968750000002
       },
       {
-        "time": 36.689,
+        "time": 36.872,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 38.574,
+        "time": 38.773,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 39.276,
+        "time": 39.474,
         "type": "move",
         "pan": -0.23815468750000002
       },
       {
-        "time": 39.873,
+        "time": 40.072,
         "type": "click",
         "pan": -0.19127968750000002
       },
       {
-        "time": 39.909,
+        "time": 40.109,
         "type": "pop",
         "pan": -0.19127968750000002
       },
       {
-        "time": 40.839,
+        "time": 41.039,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 42.741,
+        "time": 42.924,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 43.441,
+        "time": 43.624,
         "type": "move",
         "pan": -0.23815468750000002
       },
       {
-        "time": 44.039,
+        "time": 44.222,
         "type": "click",
         "pan": -0.19127968750000002
       },
       {
-        "time": 44.078,
+        "time": 44.259,
         "type": "pop",
         "pan": -0.19127968750000002
       },
       {
-        "time": 45.006,
+        "time": 45.189,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 46.907,
+        "time": 47.091,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 47.608,
+        "time": 47.791,
         "type": "move",
         "pan": -0.0048125000000000286
       },
       {
-        "time": 48.206,
+        "time": 48.389,
         "type": "click",
         "pan": 0.042062499999999975
       },
       {
-        "time": 48.243,
+        "time": 48.425,
         "type": "pop",
         "pan": 0.042062499999999975
       },
       {
-        "time": 49.172,
+        "time": 49.355,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 51.073,
+        "time": 51.257,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 51.774,
+        "time": 51.958,
         "type": "move",
         "pan": -0.0048125000000000286
       },
       {
-        "time": 52.372,
+        "time": 52.555,
         "type": "click",
         "pan": 0.042062499999999975
       },
       {
-        "time": 52.41,
+        "time": 52.592,
         "type": "pop",
         "pan": 0.042062499999999975
       },
       {
-        "time": 53.339,
+        "time": 53.522,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 55.24,
+        "time": 55.423,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 55.942,
+        "time": 56.123,
         "type": "move",
         "pan": -0.0048125000000000286
       },
       {
-        "time": 56.539,
+        "time": 56.721,
         "type": "click",
         "pan": 0.042062499999999975
       },
       {
-        "time": 56.575,
+        "time": 56.759,
         "type": "pop",
         "pan": 0.042062499999999975
       },
       {
-        "time": 57.505,
+        "time": 57.688,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 59.406,
+        "time": 59.589,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 60.107,
+        "time": 60.29,
         "type": "move",
         "pan": -0.0048125000000000286
       },
       {
-        "time": 60.705,
+        "time": 60.888,
         "type": "click",
         "pan": 0.042062499999999975
       },
       {
-        "time": 60.742,
+        "time": 60.926,
         "type": "pop",
         "pan": 0.042062499999999975
       },
       {
-        "time": 61.672,
+        "time": 61.855,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 63.573,
+        "time": 63.755,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 64.274,
+        "time": 64.458,
         "type": "move",
         "pan": 0.23660039062500005
       },
       {
-        "time": 64.872,
+        "time": 65.055,
         "type": "click",
         "pan": 0.28347539062500005
       },
       {
-        "time": 64.908,
+        "time": 65.092,
         "type": "pop",
         "pan": 0.28347539062500005
       },
       {
-        "time": 65.838,
+        "time": 66.021,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 67.739,
+        "time": 67.922,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 68.441,
+        "time": 68.623,
         "type": "move",
         "pan": 0.23660039062500005
       },
       {
-        "time": 69.038,
+        "time": 69.221,
         "type": "click",
         "pan": 0.28347539062500005
       },
       {
-        "time": 69.075,
+        "time": 69.258,
         "type": "pop",
         "pan": 0.28347539062500005
       },
       {
-        "time": 70.005,
+        "time": 70.188,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 71.906,
+        "time": 72.088,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 72.606,
+        "time": 72.789,
         "type": "move",
         "pan": 0.23660039062500005
       },
       {
-        "time": 73.205,
+        "time": 73.387,
         "type": "click",
         "pan": 0.28347539062500005
       },
       {
-        "time": 73.242,
+        "time": 73.425,
         "type": "pop",
         "pan": 0.28347539062500005
       },
       {
-        "time": 74.171,
+        "time": 74.354,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 76.072,
+        "time": 76.255,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 76.108,
+        "time": 76.291,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 80.24,
+        "time": 80.425,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 80.906,
+        "time": 81.089,
         "type": "move",
         "pan": -0.278725
       },
       {
-        "time": 81.487,
+        "time": 81.67,
         "type": "click",
         "pan": -0.23185000000000003
       },
       {
-        "time": 81.524,
+        "time": 81.708,
         "type": "pop",
         "pan": -0.23185000000000003
       },
       {
-        "time": 82.454,
+        "time": 82.637,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 83.805,
+        "time": 83.989,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 84.506,
+        "time": 84.689,
         "type": "move",
         "pan": -0.10966250000000002
       },
       {
-        "time": 85.104,
+        "time": 85.287,
         "type": "click",
         "pan": -0.06278750000000002
       },
       {
-        "time": 85.141,
+        "time": 85.324,
         "type": "pop",
         "pan": -0.06278750000000002
       },
       {
-        "time": 86.071,
+        "time": 86.253,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 87.421,
+        "time": 87.605,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 88.122,
+        "time": 88.306,
         "type": "move",
         "pan": -0.278725
       },
       {
-        "time": 88.704,
+        "time": 88.904,
         "type": "click",
         "pan": -0.23185000000000003
       },
       {
-        "time": 88.741,
+        "time": 88.941,
         "type": "pop",
         "pan": -0.23185000000000003
       },
       {
-        "time": 89.67,
+        "time": 89.87,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 91.022,
+        "time": 91.222,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 91.721,
+        "time": 91.924,
         "type": "move",
         "pan": -0.10966250000000002
       },
       {
-        "time": 92.304,
+        "time": 92.502,
         "type": "click",
         "pan": -0.06278750000000002
       },
       {
-        "time": 92.34,
+        "time": 92.541,
         "type": "pop",
         "pan": -0.06278750000000002
       },
       {
-        "time": 93.27,
+        "time": 93.47,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 94.604,
+        "time": 94.821,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 95.305,
+        "time": 95.522,
         "type": "move",
         "pan": -0.278725
       },
       {
-        "time": 95.903,
+        "time": 96.12,
         "type": "click",
         "pan": -0.23185000000000003
       },
       {
-        "time": 95.94,
+        "time": 96.157,
         "type": "pop",
         "pan": -0.23185000000000003
       },
       {
-        "time": 96.87,
+        "time": 97.087,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 98.221,
+        "time": 98.437,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 98.922,
+        "time": 99.138,
         "type": "move",
         "pan": -0.10966250000000002
       },
       {
-        "time": 99.52,
+        "time": 99.719,
         "type": "click",
         "pan": -0.06278750000000002
       },
       {
-        "time": 99.557,
+        "time": 99.755,
         "type": "pop",
         "pan": -0.06278750000000002
       },
       {
-        "time": 100.487,
+        "time": 100.686,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 101.838,
+        "time": 102.02,
         "type": "click",
         "pan": 0
       },
       {
-        "time": 101.873,
+        "time": 102.058,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 104.438,
+        "time": 104.621,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 108.471,
+        "time": 108.655,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 109.138,
+        "time": 109.321,
         "type": "click",
         "pan": 0.275439453125
       },
       {
-        "time": 109.139,
+        "time": 109.321,
         "type": "paper",
         "pan": 0
       },
       {
-        "time": 112.142,
+        "time": 112.323,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 112.145,
+        "time": 112.326,
         "type": "move",
         "pan": 0.280204296875
       },
       {
-        "time": 112.719,
+        "time": 112.902,
         "type": "click",
         "pan": 0.327079296875
       },
       {
-        "time": 112.759,
+        "time": 112.945,
         "type": "pop",
         "pan": 0.327079296875
       },
       {
-        "time": 113.022,
+        "time": 113.208,
         "type": "move",
         "pan": -0.3
       },
       {
-        "time": 115.273,
+        "time": 115.439,
         "type": "click",
         "pan": 0.13375
       },
       {
-        "time": 115.568,
+        "time": 115.734,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 118.837,
+        "time": 119.003,
         "type": "section",
         "pan": 0
       },
       {
-        "time": 118.838,
+        "time": 119.004,
         "type": "move",
         "pan": 0.1625
       },
       {
-        "time": 119.669,
+        "time": 119.835,
         "type": "finish",
         "pan": 0
       }
     ],
     "events": [
       {
-        "time": 7.008,
+        "time": 7.006,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.15042499999999998
       },
       {
-        "time": 7.083,
+        "time": 7.062,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.15042499999999998
       },
       {
-        "time": 11.312,
+        "time": 11.294,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.273309375
       },
       {
-        "time": 12.874,
+        "time": 12.84,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.15042499999999998
       },
       {
-        "time": 12.914,
+        "time": 12.902,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.15042499999999998
       },
       {
-        "time": 17.127,
+        "time": 17.244,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.273309375
       },
       {
-        "time": 18.691,
+        "time": 18.806,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.15042499999999998
       },
       {
-        "time": 18.731,
+        "time": 18.848,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.15042499999999998
       },
       {
-        "time": 22.844,
+        "time": 23.061,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.273309375
       },
       {
-        "time": 24.407,
+        "time": 24.606,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.15042499999999998
       },
       {
-        "time": 24.446,
+        "time": 24.645,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.15042499999999998
       },
       {
-        "time": 28.544,
+        "time": 28.743,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.273309375
       },
       {
-        "time": 30.107,
+        "time": 30.305,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.15042499999999998
       },
       {
-        "time": 30.146,
+        "time": 30.345,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.15042499999999998
       },
       {
-        "time": 34.174,
+        "time": 34.348,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.273309375
       },
       {
-        "time": 35.76,
+        "time": 35.945,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": -0.19127968750000002
       },
       {
-        "time": 39.909,
+        "time": 40.109,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": -0.19127968750000002
       },
       {
-        "time": 44.078,
+        "time": 44.259,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": -0.19127968750000002
       },
       {
-        "time": 48.243,
+        "time": 48.425,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.042062499999999975
       },
       {
-        "time": 52.41,
+        "time": 52.592,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.042062499999999975
       },
       {
-        "time": 56.575,
+        "time": 56.759,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.042062499999999975
       },
       {
-        "time": 60.742,
+        "time": 60.926,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.042062499999999975
       },
       {
-        "time": 64.908,
+        "time": 65.092,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.28347539062500005
       },
       {
-        "time": 69.075,
+        "time": 69.258,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.28347539062500005
       },
       {
-        "time": 73.242,
+        "time": 73.425,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.28347539062500005
       },
       {
-        "time": 81.487,
+        "time": 81.67,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": -0.23185000000000003
       },
       {
-        "time": 81.524,
+        "time": 81.708,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": -0.23185000000000003
       },
       {
-        "time": 83.805,
+        "time": 83.989,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0
       },
       {
-        "time": 85.104,
+        "time": 85.287,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": -0.06278750000000002
       },
       {
-        "time": 85.141,
+        "time": 85.324,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": -0.06278750000000002
       },
       {
-        "time": 87.421,
+        "time": 87.605,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0
       },
       {
-        "time": 88.704,
+        "time": 88.904,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": -0.23185000000000003
       },
       {
-        "time": 88.741,
+        "time": 88.941,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": -0.23185000000000003
       },
       {
-        "time": 91.022,
+        "time": 91.222,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0
       },
       {
-        "time": 92.304,
+        "time": 92.502,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": -0.06278750000000002
       },
       {
-        "time": 92.34,
+        "time": 92.541,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": -0.06278750000000002
       },
       {
-        "time": 94.604,
+        "time": 94.821,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0
       },
       {
-        "time": 95.903,
+        "time": 96.12,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": -0.23185000000000003
       },
       {
-        "time": 95.94,
+        "time": 96.157,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": -0.23185000000000003
       },
       {
-        "time": 98.221,
+        "time": 98.437,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0
       },
       {
-        "time": 99.52,
+        "time": 99.719,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": -0.06278750000000002
       },
       {
-        "time": 99.557,
+        "time": 99.755,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": -0.06278750000000002
       },
       {
-        "time": 101.838,
+        "time": 102.02,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0
       },
       {
-        "time": 109.138,
+        "time": 109.321,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.275439453125
       },
       {
-        "time": 109.139,
+        "time": 109.321,
         "family": "paper",
         "source": "interface-sounds/scroll_004",
         "gain": 0.24,
         "pan": -0.2
       },
       {
-        "time": 109.289,
+        "time": 109.471,
         "family": "paper",
         "source": "interface-sounds/scratch_004",
         "gain": 0.14,
         "pan": 0.2
       },
       {
-        "time": 112.719,
+        "time": 112.902,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
         "pan": 0.327079296875
       },
       {
-        "time": 112.759,
+        "time": 112.945,
         "family": "soft-open",
         "source": "original/felt-open",
         "gain": 0.22,
         "pan": 0.327079296875
       },
       {
-        "time": 115.273,
+        "time": 115.439,
         "family": "click",
         "source": "impact-sounds/impactWood_light_000",
         "gain": 0.065,
@@ -1172,17 +1172,17 @@
       }
     ],
     "transitions": [
-      3.341,
-      5.744,
-      34.481,
-      76.108,
-      80.24,
-      101.873,
-      104.438,
-      108.471,
-      112.142,
-      115.568,
-      118.837
+      3.34,
+      5.742,
+      34.649,
+      76.291,
+      80.425,
+      102.058,
+      104.621,
+      108.655,
+      112.323,
+      115.734,
+      119.003
     ],
     "distinctRecordings": 4,
     "music": {

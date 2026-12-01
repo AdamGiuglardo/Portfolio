@@ -68,8 +68,51 @@ const filters = [
   ["telecom", "Télécoms"],
 ];
 
-function ProjectExperience() {
+const projectCopy = {
+  en: {
+    filters: ["All", "Networks", "Web", "Telecoms"],
+    categories: ["Networks", "Networks", "Web", "Telecoms", "Telecoms"],
+    titles: ["SAE 2.04 team project", "Network infrastructure", "Portfolio", "Signal analysis", "IP telephony"],
+    descriptions: [
+      "An enterprise network, from routing to essential services.",
+      "Wi-Fi, addressing, and network services on real equipment.",
+      "A website to share my journey and projects.",
+      "Observing, measuring, and understanding signals with an oscilloscope.",
+      "Connecting SIP, DECT, and analogue phones through an IP PBX.",
+    ],
+    count: (n) => `${n} project${n === 1 ? "" : "s"} shown`,
+  },
+  it: {
+    filters: ["Tutti", "Reti", "Web", "Telecomunicazioni"],
+    categories: ["Reti", "Reti", "Web", "Telecomunicazioni", "Telecomunicazioni"],
+    titles: ["Progetto integrativo SAE 2.04", "Infrastruttura di rete", "Portfolio", "Analisi dei segnali", "Telefonia IP"],
+    descriptions: [
+      "Una rete aziendale, dall’instradamento ai servizi essenziali.",
+      "Wi-Fi, indirizzamento e servizi di rete su apparecchiature reali.",
+      "Un sito per presentare il mio percorso e i miei progetti.",
+      "Osservare, misurare e capire i segnali con l’oscilloscopio.",
+      "Collegare telefoni SIP, DECT e analogici tramite un centralino IP.",
+    ],
+    count: (n) => `${n} progett${n === 1 ? "o" : "i"} visualizzat${n === 1 ? "o" : "i"}`,
+  },
+  ar: {
+    filters: ["الكل", "الشبكات", "الويب", "الاتصالات"],
+    categories: ["الشبكات", "الشبكات", "الويب", "الاتصالات", "الاتصالات"],
+    titles: ["مشروع SAE 2.04 تطبيقي", "بنية الشبكة", "ملف الأعمال", "تحليل الإشارات", "الاتصالات الهاتفية عبر الإنترنت"],
+    descriptions: [
+      "شبكة مؤسسية تشمل التوجيه والخدمات الأساسية.",
+      "Wi-Fi والعنونة وخدمات الشبكة باستخدام معدات حقيقية.",
+      "موقع لعرض مساري ومشاريعي.",
+      "مراقبة الإشارات وقياسها وفهمها باستخدام راسم الذبذبات.",
+      "ربط هواتف SIP وDECT والهواتف التناظرية عبر مقسم IP.",
+    ],
+    count: (n) => `المشاريع المعروضة: ${n}`,
+  },
+};
+
+function ProjectExperience({ language }) {
   const [activeFilter, setActiveFilter] = useState("all");
+  const copy = projectCopy[language];
   const visibleProjects = projects.filter(
     (project) => activeFilter === "all" || project.category === activeFilter,
   );
@@ -81,7 +124,7 @@ function ProjectExperience() {
     <>
       {controls &&
         createPortal(
-          filters.map(([value, label]) => (
+          filters.map(([value, label], index) => (
             <MotionButton
               key={value}
               type="button"
@@ -91,14 +134,14 @@ function ProjectExperience() {
               whileTap={{ scale: 0.96 }}
               transition={{ type: "spring", stiffness: 420, damping: 24 }}
             >
-              {label}
+              {copy?.filters[index] || label}
             </MotionButton>
           )),
           controls,
         )}
       {status &&
         createPortal(
-          `${visibleProjects.length} projet${visibleProjects.length > 1 ? "s" : ""} affiché${visibleProjects.length > 1 ? "s" : ""}`,
+          copy?.count(visibleProjects.length) || `${visibleProjects.length} projet${visibleProjects.length > 1 ? "s" : ""} affiché${visibleProjects.length > 1 ? "s" : ""}`,
           status,
         )}
       {list &&
@@ -128,12 +171,12 @@ function ProjectExperience() {
                 >
                   <span className="project-number">{project.number}</span>
                   <span className="project-text">
-                    <span className="project-title">{project.title}</span>
+                <span className="project-title">{copy?.titles[Number(project.number) - 1] || project.title}</span>
                     <span className="project-description">
-                      {project.description}
+                      {copy?.descriptions[Number(project.number) - 1] || project.description}
                     </span>
                   </span>
-                  <span className="project-category">{project.label}</span>
+                  <span className="project-category">{copy?.categories[Number(project.number) - 1] || project.label}</span>
                   <span className="project-arrow">
                     <svg
                       viewBox="0 0 24 24"
@@ -222,10 +265,18 @@ function ScrollEffects() {
 }
 
 function App() {
+  const [language, setLanguage] = useState(window.siteLanguage?.get() || document.documentElement.lang || "fr");
+  useEffect(() => {
+    const updateLanguage = (event) => setLanguage(event?.detail?.language || window.siteLanguage?.get() || document.documentElement.lang || "fr");
+    document.addEventListener("site-language-change", updateLanguage);
+    updateLanguage();
+    return () => document.removeEventListener("site-language-change", updateLanguage);
+  }, []);
+
   return (
     <MotionConfig reducedMotion="user">
       <LazyMotion features={domAnimation}>
-        <ProjectExperience />
+        <ProjectExperience language={language} />
         <ScrollEffects />
       </LazyMotion>
     </MotionConfig>

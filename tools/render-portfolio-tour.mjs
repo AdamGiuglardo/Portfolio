@@ -1,7 +1,7 @@
 import { chromium } from "playwright";
 import { createServer } from "node:http";
 import { createReadStream } from "node:fs";
-import { mkdir, stat, writeFile } from "node:fs/promises";
+import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import { dirname, extname, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFile } from "node:child_process";
@@ -72,7 +72,7 @@ try {
   await frame.addStyleTag({ content: `
     html{scroll-behavior:auto!important}*{overflow-anchor:none!important}.reveal{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
     [data-open-tour],.react-pointer-glow,.react-reading-progress{display:none!important}
-    .hero{min-height:390px!important;padding-block:22px!important}.hero h1{font-size:68px!important}.hero-description{font-size:14px!important;margin-top:16px!important}.hero-actions{margin-top:18px!important}.portrait img{height:330px!important}.availability{font-size:10px!important;margin-top:14px!important}
+    .hero{min-height:390px!important;padding-block:22px!important}.hero h1{font-size:68px!important}.hero-description{font-size:14px!important;margin-top:16px!important}.hero-actions{margin-top:18px!important}.availability{font-size:10px!important;margin-top:14px!important}
     .section{padding-block:48px!important}.project-dialog{max-height:89vh!important;width:min(980px,calc(100% - 80px))!important}.modal-content{padding:25px!important}.modal-content h3{font-size:26px!important}.modal-close{position:sticky!important;top:0!important;z-index:5!important}.project-dialog img{max-height:250px!important;object-fit:contain}
   ` });
   await page.waitForTimeout(450);
@@ -241,6 +241,22 @@ try {
   const manifestPath = sample ? resolve(renderDir, "sample-scenes.json") : resolve(root, "assets/portfolio-tour-scenes.json");
   await writeFile(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
   await writeFile(sample ? resolve(renderDir, "sample.vtt") : resolve(root, "assets/portfolio-tour.vtt"), vtt);
+  if (!sample) {
+    const frenchCues = vtt.trim().split(/\r?\n\r?\n/).slice(1);
+    for (const language of ["en", "it", "ar"]) {
+      const path = resolve(root, `assets/portfolio-tour.${language}.vtt`);
+      const translated = (await readFile(path, "utf8")).trim().split(/\r?\n\r?\n/).slice(1);
+      if (translated.length !== frenchCues.length) throw new Error(`Caption count mismatch for ${language}`);
+      const synced = translated.map((cue, index) => {
+        const lines = cue.split(/\r?\n/);
+        const source = frenchCues[index].split(/\r?\n/);
+        if (lines[0] !== source[0] || !source[1]?.includes(" --> ")) throw new Error(`Caption sequence mismatch for ${language} at cue ${index + 1}`);
+        lines[1] = source[1];
+        return lines.join("\n");
+      });
+      await writeFile(path, `WEBVTT\n\n${synced.join("\n\n")}\n`);
+    }
+  }
   await addTourSfx({ videoPath: destination, manifestPath });
   console.log(`Ready: ${destination} (${((await stat(destination)).size / 1024 / 1024).toFixed(1)} MB).`);
 } finally {

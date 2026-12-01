@@ -13443,14 +13443,105 @@ var ol = /*@__PURE__*/ al("article"), sl = /*@__PURE__*/ al("button"), cl = /*@_
 	["reseau", "Réseaux"],
 	["web", "Web"],
 	["telecom", "Télécoms"]
-];
-function pl() {
-	let [e, t] = (0, y.useState)("all"), n = dl.filter((t) => e === "all" || t.category === e), r = document.getElementById("project-filter-root"), i = document.getElementById("project-list-root"), a = document.getElementById("project-status-root");
+], pl = {
+	en: {
+		filters: [
+			"All",
+			"Networks",
+			"Web",
+			"Telecoms"
+		],
+		categories: [
+			"Networks",
+			"Networks",
+			"Web",
+			"Telecoms",
+			"Telecoms"
+		],
+		titles: [
+			"SAE 2.04 team project",
+			"Network infrastructure",
+			"Portfolio",
+			"Signal analysis",
+			"IP telephony"
+		],
+		descriptions: [
+			"An enterprise network, from routing to essential services.",
+			"Wi-Fi, addressing, and network services on real equipment.",
+			"A website to share my journey and projects.",
+			"Observing, measuring, and understanding signals with an oscilloscope.",
+			"Connecting SIP, DECT, and analogue phones through an IP PBX."
+		],
+		count: (e) => `${e} project${e === 1 ? "" : "s"} shown`
+	},
+	it: {
+		filters: [
+			"Tutti",
+			"Reti",
+			"Web",
+			"Telecomunicazioni"
+		],
+		categories: [
+			"Reti",
+			"Reti",
+			"Web",
+			"Telecomunicazioni",
+			"Telecomunicazioni"
+		],
+		titles: [
+			"Progetto integrativo SAE 2.04",
+			"Infrastruttura di rete",
+			"Portfolio",
+			"Analisi dei segnali",
+			"Telefonia IP"
+		],
+		descriptions: [
+			"Una rete aziendale, dall’instradamento ai servizi essenziali.",
+			"Wi-Fi, indirizzamento e servizi di rete su apparecchiature reali.",
+			"Un sito per presentare il mio percorso e i miei progetti.",
+			"Osservare, misurare e capire i segnali con l’oscilloscopio.",
+			"Collegare telefoni SIP, DECT e analogici tramite un centralino IP."
+		],
+		count: (e) => `${e} progett${e === 1 ? "o" : "i"} visualizzat${e === 1 ? "o" : "i"}`
+	},
+	ar: {
+		filters: [
+			"الكل",
+			"الشبكات",
+			"الويب",
+			"الاتصالات"
+		],
+		categories: [
+			"الشبكات",
+			"الشبكات",
+			"الويب",
+			"الاتصالات",
+			"الاتصالات"
+		],
+		titles: [
+			"مشروع SAE 2.04 تطبيقي",
+			"بنية الشبكة",
+			"ملف الأعمال",
+			"تحليل الإشارات",
+			"الاتصالات الهاتفية عبر الإنترنت"
+		],
+		descriptions: [
+			"شبكة مؤسسية تشمل التوجيه والخدمات الأساسية.",
+			"Wi-Fi والعنونة وخدمات الشبكة باستخدام معدات حقيقية.",
+			"موقع لعرض مساري ومشاريعي.",
+			"مراقبة الإشارات وقياسها وفهمها باستخدام راسم الذبذبات.",
+			"ربط هواتف SIP وDECT والهواتف التناظرية عبر مقسم IP."
+		],
+		count: (e) => `المشاريع المعروضة: ${e}`
+	}
+};
+function ml({ language: e }) {
+	let [t, n] = (0, y.useState)("all"), r = pl[e], i = dl.filter((e) => t === "all" || e.category === t), a = document.getElementById("project-filter-root"), o = document.getElementById("project-list-root"), s = document.getElementById("project-status-root");
 	return /* @__PURE__ */ (0, V.jsxs)(V.Fragment, { children: [
-		r && (0, ll.createPortal)(fl.map(([n, r]) => /* @__PURE__ */ (0, V.jsx)(sl, {
+		a && (0, ll.createPortal)(fl.map(([e, i], a) => /* @__PURE__ */ (0, V.jsx)(sl, {
 			type: "button",
-			"aria-pressed": e === n,
-			onClick: () => t(n),
+			"aria-pressed": t === e,
+			onClick: () => n(e),
 			whileHover: { y: -2 },
 			whileTap: { scale: .96 },
 			transition: {
@@ -13458,12 +13549,12 @@ function pl() {
 				stiffness: 420,
 				damping: 24
 			},
-			children: r
-		}, n)), r),
-		a && (0, ll.createPortal)(`${n.length} projet${n.length > 1 ? "s" : ""} affiché${n.length > 1 ? "s" : ""}`, a),
-		i && (0, ll.createPortal)(/* @__PURE__ */ (0, V.jsx)(is, {
+			children: r?.filters[a] || i
+		}, e)), a),
+		s && (0, ll.createPortal)(r?.count(i.length) || `${i.length} projet${i.length > 1 ? "s" : ""} affiché${i.length > 1 ? "s" : ""}`, s),
+		o && (0, ll.createPortal)(/* @__PURE__ */ (0, V.jsx)(is, {
 			initial: !1,
-			children: n.map((e, t) => /* @__PURE__ */ (0, V.jsx)(ol, {
+			children: i.map((e, t) => /* @__PURE__ */ (0, V.jsx)(ol, {
 				className: "project-row",
 				initial: {
 					opacity: 0,
@@ -13521,15 +13612,15 @@ function pl() {
 							className: "project-text",
 							children: [/* @__PURE__ */ (0, V.jsx)("span", {
 								className: "project-title",
-								children: e.title
+								children: r?.titles[Number(e.number) - 1] || e.title
 							}), /* @__PURE__ */ (0, V.jsx)("span", {
 								className: "project-description",
-								children: e.description
+								children: r?.descriptions[Number(e.number) - 1] || e.description
 							})]
 						}),
 						/* @__PURE__ */ (0, V.jsx)("span", {
 							className: "project-category",
-							children: e.label
+							children: r?.categories[Number(e.number) - 1] || e.label
 						}),
 						/* @__PURE__ */ (0, V.jsx)("span", {
 							className: "project-arrow",
@@ -13545,10 +13636,10 @@ function pl() {
 					]
 				})
 			}, e.number))
-		}), i)
+		}), o)
 	] });
 }
-function ml() {
+function hl() {
 	let e = il(), { scrollYProgress: t } = Yc(), n = rl(t, {
 		stiffness: 115,
 		damping: 28,
@@ -13596,13 +13687,17 @@ function ml() {
 		}
 	})] });
 }
-function hl() {
-	return /* @__PURE__ */ (0, V.jsx)(ps, {
+function gl() {
+	let [e, t] = (0, y.useState)(window.siteLanguage?.get() || document.documentElement.lang || "fr");
+	return (0, y.useEffect)(() => {
+		let e = (e) => t(e?.detail?.language || window.siteLanguage?.get() || document.documentElement.lang || "fr");
+		return document.addEventListener("site-language-change", e), e(), () => document.removeEventListener("site-language-change", e);
+	}, []), /* @__PURE__ */ (0, V.jsx)(ps, {
 		reducedMotion: "user",
 		children: /* @__PURE__ */ (0, V.jsxs)(ds, {
 			features: pc,
-			children: [/* @__PURE__ */ (0, V.jsx)(pl, {}), /* @__PURE__ */ (0, V.jsx)(ml, {})]
+			children: [/* @__PURE__ */ (0, V.jsx)(ml, { language: e }), /* @__PURE__ */ (0, V.jsx)(hl, {})]
 		})
 	});
 }
-(0, ul.createRoot)(document.getElementById("motion-react-root")).render(/* @__PURE__ */ (0, V.jsx)(hl, {}));
+(0, ul.createRoot)(document.getElementById("motion-react-root")).render(/* @__PURE__ */ (0, V.jsx)(gl, {}));
